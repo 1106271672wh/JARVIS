@@ -1,0 +1,12 @@
+openai
+python-dotenv
+fastapi
+uvicorn
+pydantic
+httpx
+duckduckgo-search
+ddgs
+sse-starlette
+PyMuPDF
+python-docx
+openpyxl

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS Agent</title>
+    <link rel="stylesheet" href="/static/style.css?v=20260518-structured-output-2">
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="brand">JARVIS Agent</div>
+            <button class="new-chat-button" id="newChatButton" type="button">新对话</button>
+            <p class="sidebar-note">本地浏览器版 AI Agent<br>支持工具调用与文档读取</p>
+        </aside>
+
+        <main class="chat-panel">
+            <header class="chat-header">
+                <h1>AI Agent 助手</h1>
+            </header>
+
+            <section class="messages" id="messages" aria-live="polite">
+                <div class="message assistant">
+                    <div class="message-bubble">你好主人，我是贾维斯。你可以问我任何问题，我还能搜索网络、查天气、读文档、执行代码等。</div>
+                </div>
+            </section>
+
+            <form class="composer" id="chatForm">
+                <div class="composer-inner">
+                    <textarea
+                        id="messageInput"
+                        rows="1"
+                        placeholder="给贾维斯发送消息..."
+                        autocomplete="off"
+                    ></textarea>
+                    <button id="sendButton" type="submit">发送</button>
+                </div>
+                <div class="hint">Enter 发送，Shift + Enter 换行</div>
+            </form>
+        </main>
+    </div>
+
+    <script src="/static/app.js?v=20260518-structured-output-2"></script>
+</body>
+</html>
